@@ -1,0 +1,3 @@
+1.Hazing is basically form of an initiation and in some cases bullying or harassing.
+2.Yes, in coding and in some cases being hazed by your computer for some reason like making it angry or you just don't understand how to operate it.
+3. When highly educated people think lowly of themselves and when dumb people think highly of themselves makes people in CS who know what they are doing feel bored, and people who don't know they think they know everything.
