@@ -1,0 +1,1 @@
+I predict that the expectations regarding problem solving in class to be the same as we talked about its the same as it is supposed to be and we will do these steps as they show define problem, generate solutions, decide the course of action, implement the solution, and evaluate the solution. We will be expected do do this as accurate as possible. 
