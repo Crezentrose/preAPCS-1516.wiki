@@ -1,0 +1,1 @@
+Algorithmic art is visual art made by algorithms and usually is made with any color. 
